@@ -3,25 +3,25 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   
   <url>
-    <loc>https://chikuwa.app/about/</loc>
+    <loc>https://smoothcoat.app/about/</loc>
   </url>
   
   <url>
-    <loc>https://chikuwa.app/</loc>
+    <loc>https://smoothcoat.app/</loc>
     <priority>0</priority>
   </url>
   
   <url>
-    <loc>https://chikuwa.app/categories/</loc>
+    <loc>https://smoothcoat.app/categories/</loc>
     <priority>0</priority>
   </url>
   
   <url>
-    <loc>https://chikuwa.app/service/</loc>
+    <loc>https://smoothcoat.app/service/</loc>
   </url>
   
   <url>
-    <loc>https://chikuwa.app/tags/</loc>
+    <loc>https://smoothcoat.app/tags/</loc>
     <priority>0</priority>
   </url>
   
